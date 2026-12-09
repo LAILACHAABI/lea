@@ -1,0 +1,64 @@
+# **Machine Learning – A Brief Introduction**
+
+**Machine Learning (ML)** is a branch of Artificial Intelligence (AI) that enables computers to learn from data and improve their performance without being explicitly programmed for every task.
+
+### **1. How does Machine Learning work?**
+
+Machine Learning works through three main steps:
+
+1. **Data collection:** Gathering information from different sources.
+2. **Training:** Teaching a computer to recognize patterns in data.
+3. **Prediction:** Using the trained model to make decisions or predictions about new data.
+
+### **2. Types of Machine Learning**
+
+[How Machines Learn — Machine Learning Explained for Developers | by Lajesh Ds | CodeX | Apr, 2026 | Medium](https://images.openai.com/static-rsc-4/kBM81ilQoLmBsKyJj8Q7x-Vs_zOtknyjkUj5sWx2l90hC-4uqy8YBoNCqYD20HAwLQerzSkFl-VUfNZFF65gjvLPnTNzw9B-cM47BP4fFyRLpmz5Yb9qUDeiD1PykHTMU5tNfKAGJKlB_cyaWBCd2laLjgs98PhjyYko_9ynXn8?purpose=inline)
+
+[medium.com](https://medium.com/codex/how-machines-learn-machine-learning-explained-for-developers-37a424062dd5?utm_source=chatgpt.com)
+
+- **Supervised Learning:** Learning from labelled data. Example: identifying spam emails.
+- **Unsupervised Learning:** Finding patterns in unlabelled data. Example: grouping customers.
+- **Reinforcement Learning:** Learning through rewards and penalties. Example: training a robot.
+
+### **3. Applications of Machine Learning**
+
+- Healthcare: Detecting diseases.
+- Finance: Detecting fraud.
+- Education: Personalized learning.
+- Transportation: Self-driving cars.
+- E-commerce: Product recommendations.
+
+### **4. Advantages and Disadvantages**
+
+**Advantages:**
+
+- Automates tasks.
+- Analyzes large amounts of data.
+- Improves predictions.
+- Saves time.
+
+**Disadvantages:**
+
+- Requires quality data.
+- Can produce inaccurate results.
+- Can be expensive.
+- May create privacy problems.
+
+### **5. Important Vocabulary**
+
+| English    | French              |
+| ---------- | ------------------- |
+| Data       | Données             |
+| Algorithm  | Algorithme          |
+| Model      | Modèle              |
+| Training   | Entraînement        |
+| Prediction | Prédiction          |
+| Learning   | Apprentissage       |
+| Dataset    | Ensemble de données |
+| Accuracy   | Précision           |
+
+### **6. Conclusion**
+
+Machine Learning is an important technology that allows computers to learn from experience and data. It is widely used in Artificial Intelligence, medicine, finance and many other fields.
+
+**Important:** Python is one of the most popular programming languages used to develop Machine Learning applications.

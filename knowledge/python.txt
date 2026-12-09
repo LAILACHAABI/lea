@@ -1,0 +1,48 @@
+# **Python – A Brief Introduction**
+
+**Python** is a popular, high-level programming language created by Guido van Rossum and first released in 1991.
+
+It is known for its simple syntax, readability and ease of learning. Python is widely used by beginners and professional developers.
+
+### **1. What is Python used for?**
+
+- **Artificial Intelligence (AI):** Developing intelligent systems.
+- **Machine Learning:** Training computers to learn from data.
+- **Data Science:** Analyzing and visualizing data.
+- **Web Development:** Building websites and applications.
+- **Automation:** Automating repetitive tasks.
+
+### **2. Advantages of Python**
+
+- Easy to learn and understand.
+- Free and open-source.
+- Works on different operating systems.
+- Has many libraries and frameworks.
+- Supported by a large community.
+
+### **3. Simple Python example**
+
+```
+name = "John"age = 25print("Hello", name)print("Your age is", age)
+```
+
+**Output:**
+
+```
+Hello John
+Your age is 25
+```
+
+### **4. Important Python libraries**
+
+| Library      | Main purpose              |
+| ------------ | ------------------------- |
+| NumPy        | Mathematical calculations |
+| Pandas       | Data analysis             |
+| Matplotlib   | Data visualization        |
+| Scikit-learn | Machine Learning          |
+| TensorFlow   | Deep Learning             |
+
+### **5. Conclusion**
+
+Python is a powerful and versatile programming language. It is an excellent choice for beginners, especially those interested in Artificial Intelligence, Machine Learning and Data Science.
